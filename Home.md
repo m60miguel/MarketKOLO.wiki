@@ -1,9 +1,14 @@
-# **PROYECTO MARKETPLACE**
-## **Explicación arquitectural - MarketPlace KOLO**
+# **PROYECTO MARKETPLACE KOLO**
+## **Explicación arquitectural**
 
 <a href=”https://www.justinmind.com/usernote/tests/32678627/32843350/32843896/index.html”>https://www.justinmind.com/usernote/tests/32678627/32843350/32843896/index.html</a>.
 
 ## **DTO**
+<p>Con base en las variables creadas en cada entidad, procedemos a crear sus respectivos métodos GET y SET y lego procedemos a crear lo siguiente:</p>
+<br>
+* Creamos un método de tipo Entity para proceder a enviar los datos que ingresamos en las variables de tipo SET que respectivamente asociamos al principio.<br>
+* Luego, creamos un método de tipo DTO para traer los datos almacenados en las entidades, las variables que vamos a utilizar son los tipos GET asociados al principio y se van a traer solo los datos que se estén llamando en la cada variable utilizada, es decir, dato por dato.<br>
+* Por último, creamos un método lista de tipo DTO, en el cuál vamos a traer una lista de todos los datos que están almacenados en la tabla-entidad utilizada haciendo un recorrido de cada dato que está ingresado en esa entidad.<br>
 
 ## **Logic**
 
