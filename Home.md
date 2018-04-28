@@ -11,6 +11,13 @@
 * Por último, creamos un método lista de tipo DTO, en el cuál vamos a traer una lista de todos los datos que están almacenados en la tabla-entidad utilizada haciendo un recorrido de cada dato que está ingresado en esa entidad.<br>
 
 ## **Logic**
+<p>Se empieza creando una variable de tipo Persistence de la tabla con la que va a trabajar. Luego, procedemos a realizar lo siguiente:</p>
+<br>
+* Creamos un método lista de tipo Entity en el cuál vamos a obtener todos los objetos que están en la tabla de la entidad.<br>
+* Luego, creamos otro método de tipo Entity en el cuál vamos a traer un objeto de la tabla-entidad con la que estamos trabajando. Este objeto lo llamamos ingresando como parámetro el id.<br>
+* Siguiente, realizamos un método de tipo Entity que va a crear un nuevo objeto y retorne el objeto creado.<br>
+* Después, vamos a crear un método de tipo Entity que va a actualizar los valores del objeto en el que estamos trabajando. Debemos ingresar como parámetro el id del objeto y una vez encontrado procederá a actualizar los valores en la tabla de la entidad.<br>
+* Por último, procedemos a crear un método vacio que ingresando como parámetro el ib del objeto en el estamos trabajando, eliminará ese objeto en la tabla de la entidad.<br>
 
 ## **Servicios REST**
 <p>Para cada tabla se crea una variable de tipo XxxLogic con el cual vamos a llamar los métodos de tipo CRUD (Create, Read, Update y Delete), y estos métodos los vamos a utilizar en funciones GET, POST, PUT y DELETE de tipo XxxDTO</p>
