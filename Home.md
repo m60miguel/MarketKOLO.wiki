@@ -1,7 +1,7 @@
 # **PROYECTO MARKETPLACE KOLO**
 ## **Explicación arquitectural**
 
-<a href=”https://www.justinmind.com/usernote/tests/32678627/32843350/32843896/index.html”>https://www.justinmind.com/usernote/tests/32678627/32843350/32843896/index.html</a>.
+<a href=”https://www.justinmind.com/usernote/prototypes/35187452/35187508/35187510/index.html”>https://www.justinmind.com/usernote/prototypes/35187452/35187508/35187510/index.html</a>.
 
 ## **DTO**
 <p>Con base en las variables creadas en cada entidad, procedemos a crear sus respectivos métodos GET y SET y lego procedemos a crear lo siguiente:</p>
