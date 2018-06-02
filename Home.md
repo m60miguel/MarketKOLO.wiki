@@ -31,6 +31,6 @@
 ## **Vista**
 <p>El consumo de los servicios del MarketPlace KOLO consta de tres pasos:</p>
 <br>
-1. Se implementa una interfaz Java Persistence para realizar los procesos de creación, actualización, eliminación y de busqueda (general, por id y por nombre) consumiendo los datos generados por cada Entity.
-2. Luego se implementa una interfaz Java Beam pra realizar los consumos de los datos que se procesaron en cada persistencia (Transacciones), lo que genera poder realizar desarrollo de procesos más enfocados al negocio. En este punto se utilizan los procesos del punto anterior para utlizarlos en una clase en concreto (p.e. creación producto, actualización producto, eliminación producto, y búsqueda de un producto por su id, nombre o todos los productos).
-3. Se implementa una interfaz JAX-RS para el consumo de los servicios web REST; entre ellas se utilizan anotaciones para el consumo de los servicios que vamos a necesitar: @GET, @POST, @PUT y @DELETE
+1. Se implementa una interfaz Java Persistence para realizar los procesos de creación, actualización, eliminación y de busqueda (general, por id y por nombre) consumiendo los datos generados por cada Entity.<br>
+2. Luego se implementa una interfaz Java Beam pra realizar los consumos de los datos que se procesaron en cada persistencia (Transacciones), lo que genera poder realizar desarrollo de procesos más enfocados al negocio. En este punto se utilizan los procesos del punto anterior para utlizarlos en una clase en concreto (p.e. creación producto, actualización producto, eliminación producto, y búsqueda de un producto por su id, nombre o todos los productos).<br>
+3. Se implementa una interfaz JAX-RS para el consumo de los servicios web REST; entre ellas se utilizan anotaciones para el consumo de los servicios que vamos a necesitar: @GET, @POST, @PUT y @DELETE<br>
