@@ -27,3 +27,5 @@
 3. Tercero, creamos una función para generar un nuevo valor para la tabla de vamos a utilizar y el resultado lo retornaremos a la clase tipo DTO de la tabla utilizada.<br>
 4. Luego, creamos una función para actualizar un valor de la tabla con base en la id y nos retorne el nuevo valor dependiendo si existe o no la entidad llamada con la id.<br>
 5. Por último, creamos una función para eliminar un valor almacenado en la tabla con base en el parámetro id enviado para que lo busque y una vez encontrado lo borre.<br>
+
+## **Vista**
