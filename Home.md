@@ -42,5 +42,6 @@
 * JavaScript (específicamente la biblioteca jQuery) para implementar estilos avanzados y agradables al cliente<br>
 
 <p>El framework front-end que se implementa para el MarketPlace KOLO es Foundation.</p>
+
 <p>Su implementación consiste en importar librerias de tipo css para realizar el diseño de la página web (en nuestro caso se importa la libreria foundation.css). El sistema de cuadrículas que implementa la versión 6.4.2 de foundation se invocan por medio de grids (en bootstrap se utiliza la palabra reservada col).</p>
 <p>Básicamente, la página web se divide en: un top-bar para el título del proyecto, un grid-x con un drilldown al lado izquierdo de la pantalla para realizar un menú de creación y edición de las clases Entity, y al lado derecho con el contenido que se quiera mostrar en cada archivo .html (tablas, formularios, productos, etc.); y en la parte inferior de la pantalla se utliza un footer para mostrar los datos generales de contacto de los administradores del portal web.</p>
